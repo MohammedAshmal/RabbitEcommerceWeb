@@ -1,0 +1,2 @@
+## Frontend Development In Progress
+currently working on the frontend of this project. UI components, page layouts, and user interactions are under active development. Updates will be pushed frequently as features are completed.
